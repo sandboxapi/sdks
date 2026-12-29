@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "id": "exec_batch_1",
+      "status": "completed",
+      "language": "python3",
+      "stdout": "2\n",
+      "stderr": "",
+      "exit_code": 0,
+      "execution_time_ms": 18,
+      "memory_used_kb": 8192,
+      "timeout": 5,
+      "created_at": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "exec_batch_2",
+      "status": "error",
+      "language": "javascript",
+      "stdout": "",
+      "stderr": "ReferenceError: x is not defined\n",
+      "exit_code": 1,
+      "execution_time_ms": 22,
+      "memory_used_kb": 10240,
+      "timeout": 5,
+      "created_at": "2026-12-06T12:00:00Z",
+      "truncated": true
+    }
+  ],
+  "total": 2,
+  "completed": 1,
+  "failed": 1
+}

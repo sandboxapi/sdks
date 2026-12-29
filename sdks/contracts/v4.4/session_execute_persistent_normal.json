@@ -1,0 +1,11 @@
+{
+  "session_id": "sess_v44_persistent_001",
+  "status": "completed",
+  "stdout": "42\n",
+  "stderr": "",
+  "exit_code": 0,
+  "execution_time_ms": 6,
+  "memory_used_kb": 12288,
+  "timeout": 10,
+  "expires_at": "2026-12-06T12:05:00Z"
+}

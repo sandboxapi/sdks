@@ -1,0 +1,59 @@
+{
+  "channel": "direct_api",
+  "billing_channel": "direct",
+  "tier": "pro",
+  "languages": [
+    "bash",
+    "c",
+    "cpp",
+    "csharp",
+    "go",
+    "java",
+    "javascript",
+    "php",
+    "python3",
+    "ruby",
+    "rust",
+    "typescript"
+  ],
+  "limits": {
+    "sync_timeout_max_seconds": 60,
+    "async_timeout_max_seconds": 60,
+    "max_batch_items": 50,
+    "max_code_size_bytes": 1048576,
+    "max_stdin_size_bytes": 1048576,
+    "max_request_body_bytes": 2097152,
+    "max_output_size_bytes": 1048576,
+    "sessions_enabled": true,
+    "max_concurrent_sessions": 2,
+    "session_idle_ttl_max_seconds": 900,
+    "session_files_enabled": true,
+    "session_max_file_bytes": 5242880,
+    "session_max_total_file_bytes": 26214400,
+    "package_install_enabled": true,
+    "network_enabled": true,
+    "network_allowed_domains_enabled": true,
+    "network_max_domain_rules": 32,
+    "async_enabled": true
+  },
+  "quota": {
+    "known": true,
+    "limit": 10000,
+    "used": 50,
+    "remaining": 9950,
+    "reset_at": "2027-01-01T00:00:00Z"
+  },
+  "billing_rules": {
+    "execute": "1_unit",
+    "execute_batch": "1_unit_per_item",
+    "execute_stream": "1_unit",
+    "read_discovery": "unmetered",
+    "session_create": "unmetered",
+    "session_delete": "unmetered",
+    "session_execute": "1_unit",
+    "session_files": "unmetered",
+    "session_get": "unmetered",
+    "session_install": "unmetered",
+    "session_list": "unmetered"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "@sandboxapi/sdk",
+  "version": "0.1.0-dev.0",
+  "description": "Official zero-dependency TypeScript/JavaScript SDK for SandboxAPI (v1 REST, 4.3.0+ with v4.4 persistent Python session support)",
+  "license": "MIT",
+  "author": "SandboxAPI (Omnimarkt) <hello@sandboxapi.dev>",
+  "homepage": "https://sandboxapi.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandboxapi/sdks.git",
+    "directory": "sdks/typescript"
+  },
+  "keywords": [
+    "sandbox",
+    "code-execution",
+    "ai-agents",
+    "gvisor",
+    "sandboxapi"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build:esm": "tsc -p tsconfig.esm.json && node --input-type=module -e \"import fs from 'node:fs'; fs.writeFileSync('dist/esm/package.json', JSON.stringify({type:'module'}) + '\\n')\"",
+    "build:cjs": "tsc -p tsconfig.cjs.json && node --input-type=module -e \"import fs from 'node:fs'; fs.writeFileSync('dist/cjs/package.json', JSON.stringify({type:'commonjs'}) + '\\n')\"",
+    "build": "node --input-type=module -e \"import fs from 'node:fs'; fs.rmSync('dist',{recursive:true,force:true})\" && npm run build:esm && npm run build:cjs",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run build",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p test/consumer/tsconfig.json",
+    "test": "npm run build && node --input-type=module -e \"import fs from 'node:fs'; fs.rmSync('dist-test',{recursive:true,force:true})\" && tsc -p tsconfig.test.json && node --test dist-test/*.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "id": "exec_v44_batch_001",
+      "status": "completed",
+      "language": "python3",
+      "stdout": "2\n",
+      "stderr": "",
+      "exit_code": 0,
+      "execution_time_ms": 18,
+      "memory_used_kb": 8192,
+      "timeout": 5,
+      "created_at": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "",
+      "status": "error",
+      "language": "javascript",
+      "stdout": "",
+      "stderr": "",
+      "exit_code": -1,
+      "execution_time_ms": 0,
+      "memory_used_kb": 0,
+      "timeout": 0,
+      "created_at": "0001-01-01T00:00:00Z"
+    }
+  ],
+  "total": 2,
+  "completed": 1,
+  "failed": 1
+}

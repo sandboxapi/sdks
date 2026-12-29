@@ -1,0 +1,22 @@
+{
+  "session_id": "sess_fixture_001",
+  "manager": "pip",
+  "status": "partial",
+  "installed": [
+    {
+      "name": "factory-boy",
+      "version": "3.3.1",
+      "source": "mirror"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "pndas",
+      "spec": "pndas",
+      "reason": "TYPOSQUAT_SUSPECTED",
+      "suggested_name": "pandas"
+    }
+  ],
+  "execution_time_ms": 1240,
+  "cache_hit_rate": 1
+}

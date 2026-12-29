@@ -1,0 +1,10 @@
+{
+  "job_id": "job_fixture_002",
+  "status": "failed",
+  "language": "python3",
+  "error_code": "SERVICE_UNAVAILABLE",
+  "error": "No execution slot became available before the wait deadline.",
+  "submitted_at": "2026-12-06T12:00:00Z",
+  "started_at": "2026-12-06T12:00:00Z",
+  "finished_at": "2026-12-06T12:00:02Z"
+}

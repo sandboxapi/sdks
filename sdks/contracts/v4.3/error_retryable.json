@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "RATE_LIMITED",
+    "message": "Rate limit exceeded. Retry after 7 seconds.",
+    "reason": "retryable",
+    "retry_after": "7"
+  }
+}

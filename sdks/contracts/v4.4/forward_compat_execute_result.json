@@ -1,0 +1,24 @@
+{
+  "id": "exec_future_001",
+  "status": "future_status",
+  "language": "python3",
+  "stdout": "hello\n",
+  "stderr": "",
+  "exit_code": 0,
+  "execution_time_ms": 42,
+  "memory_used_kb": 12288,
+  "timeout": 10,
+  "created_at": "2026-12-06T12:00:00Z",
+  "future_text": "not known to this SDK",
+  "future_count": 3,
+  "future_flag": true,
+  "future_null": null,
+  "future_object": {
+    "nested": 1
+  },
+  "future_list": [
+    "a",
+    2,
+    null
+  ]
+}

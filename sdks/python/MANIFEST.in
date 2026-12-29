@@ -1,0 +1,2 @@
+# The tests need files that are not part of the package, so the source distribution leaves them out.
+prune tests

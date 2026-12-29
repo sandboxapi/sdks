@@ -1,0 +1,11 @@
+{
+  "session_id": "sess_fixture_001",
+  "status": "completed",
+  "stdout": "7\n",
+  "stderr": "",
+  "exit_code": 0,
+  "execution_time_ms": 31,
+  "memory_used_kb": 11264,
+  "timeout": 10,
+  "expires_at": "2026-12-06T12:05:00Z"
+}

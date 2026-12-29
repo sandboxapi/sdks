@@ -1,0 +1,14 @@
+{
+  "session_id": "sess_fixture_001",
+  "files": [
+    {
+      "path": "data/orders.csv",
+      "size_bytes": 128,
+      "content_type": "text/csv; charset=utf-8",
+      "modified_at": "2026-12-06T12:00:02Z"
+    }
+  ],
+  "total": 1,
+  "total_bytes": 128,
+  "truncated": false
+}

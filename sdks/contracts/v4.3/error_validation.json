@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "UNSUPPORTED_LANGUAGE",
+    "message": "Language is not supported",
+    "reason": "unsupported_language",
+    "field": "language"
+  }
+}

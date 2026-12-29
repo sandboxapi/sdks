@@ -1,0 +1,16 @@
+{
+  "languages": [
+    {
+      "id": "python3",
+      "name": "Python",
+      "version": "3.12.3",
+      "aliases": [
+        "python",
+        "py",
+        "py3"
+      ],
+      "file_extension": ".py",
+      "example": "print('Hello, World!')"
+    }
+  ]
+}
