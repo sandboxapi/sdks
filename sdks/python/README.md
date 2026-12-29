@@ -42,7 +42,8 @@ if result.ok:
     print(result.stdout)  # 5050
 print(result.meta.quota.remaining)
 
-# Streaming returns every outcome, including API errors, instead of raising.
+# Streaming returns a refused request as an outcome instead of raising, so check it.
+# Only a bad argument still raises InvalidRequestError.
 outcome = client.stream("print('hello')", on_stdout=lambda text: print(text, end=""))
 outcome.raise_for_error()  # raises for a rejected request (401, 429) or a broken stream
 if not outcome.ok:
@@ -85,7 +86,7 @@ except UnknownOutcomeError as err:
 - `InvalidRequestError` (also a `ValueError`) means a bad argument or setting. Nothing was sent.
 - `APIError` is a definite answer from the API. Subclasses such as `RateLimitError` and `NotFoundError` name the common cases.
 - `UnknownOutcomeError` means there was no usable answer. Its `dispatched` attribute is `False` only when the request was certainly not sent, for example after a failed DNS lookup, connection or TLS check. HTTP 502, 504 and 52x from a gateway on anything but a GET also raise it, with the code in `status`.
-- `execute_with_outcome()` returns a dict instead of raising. Its `kind` is `program_result`, `api_error`, `completion_unknown` (the request may have run) or `not_dispatched` (it was not sent). A stream outcome uses `not_dispatched` in the same way.
+- `execute_with_outcome()` returns a dict instead of raising, except `InvalidRequestError`, which it still raises. Its `kind` is `program_result`, `api_error`, `completion_unknown` (the request may have run) or `not_dispatched` (it was not sent). A stream outcome uses `not_dispatched` in the same way.
 - Every error has `request_id` (the `X-Request-ID` to quote to support), `account_request_id`, `known_job_id` and `known_session_id` when they are known.
 
 ### Batches

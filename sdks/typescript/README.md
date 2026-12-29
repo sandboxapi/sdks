@@ -2,14 +2,14 @@
 
 Zero-dependency TypeScript/JavaScript SDK for [SandboxAPI](https://sandboxapi.dev) (`/v1` REST), built on standard `fetch`, `AbortSignal`, and Web Streams (Node `>= 20` and edge runtimes; dual ESM + CJS).
 
-> **Status (`0.1.0-dev.0`):** A development version, only for testing. The first stable version is not yet published. `npm ci && npm pack` in the SDK's own directory builds a package for local use.
+> **Status (`0.1.0-dev.1`):** A development version, only for testing. The first stable version is not yet published. `npm ci && npm pack` in the SDK's own directory builds a package for local use.
 
 ## Server Compatibility
 
 | SDK Version | SandboxAPI Server | Notes |
 |---|---|---|
-| `0.1.0-dev.0` | `>= 4.3.0` (`MIN_API_VERSION = "4.3.0"`) | Full support for `/v1/execute`, streaming, batch, async jobs, `/v1/me`, `/v1/packages`, sessions, curated installs, and session workspace file CRUD. |
-| `0.1.0-dev.0` | `>= 4.4.0` | Adds opt-in `interpreter_mode: 'persistent'` on networkless `python3` sessions and `kernel_restarted` reporting. Explicitly requesting `'persistent'` against a `4.3.x` server fails fast with `UnsupportedFeatureError` and cleans up the created session. |
+| `0.1.0-dev.1` | `>= 4.3.0` (`MIN_API_VERSION = "4.3.0"`) | Full support for `/v1/execute`, streaming, batch, async jobs, `/v1/me`, `/v1/packages`, sessions, curated installs, and session workspace file CRUD. |
+| `0.1.0-dev.1` | `>= 4.4.0` | Adds opt-in `interpreter_mode: 'persistent'` on networkless `python3` sessions and `kernel_restarted` reporting. Explicitly requesting `'persistent'` against a `4.3.x` server fails fast with `UnsupportedFeatureError` and cleans up the created session. |
 
 ## Install
 
