@@ -2,7 +2,7 @@
 
 All notable changes to the `sandboxapi-sdk` Python SDK (`import sandboxapi`) will be documented in this file.
 
-## 0.1.0.dev0 (unreleased)
+## 0.1.0 (2026-12-29)
 
 - Initial zero-dependency synchronous (`SandboxAPI`, `SessionHandle`) and `asyncio` (`AsyncSandboxAPI`, `AsyncSessionHandle`) Python SDK targeting SandboxAPI `/v1` REST (`MIN_API_VERSION = "4.3.0"`, with forward-compatible v4.4 persistent Python session support).
 - Full endpoint parity: `health`, `languages`, `me`, `packages`, `execute`, `stream`, `batch`, async `submit`/`poll`/`wait_for_job`/`run_async`/`cancel`, sessions (`create_session`, `open_session` context manager, `list_sessions`, `get_session`, `session_execute`, `install_packages`, `close_session`), and bounded session workspace file CRUD (`list_session_files`, `upload_session_file` raw + multipart, `download_session_file`, `delete_session_file`).

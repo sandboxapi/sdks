@@ -2,7 +2,7 @@
 
 All notable changes to `@sandboxapi/sdk` will be documented in this file.
 
-## 0.1.0-dev.1 (unreleased)
+## 0.1.0 (2026-12-29)
 
 - Zero-dependency TypeScript/JavaScript SDK for SandboxAPI `/v1` REST (`MIN_API_VERSION = "4.3.0"`), as ESM and CommonJS for Node 20 and later and for edge runtimes. The types also compile without the DOM library.
 - Covers every endpoint: `health`, `languages`, `me`, `packages`, `execute`, `stream`, `batch`, async `submit`/`poll`/`waitForJob`/`runAsync`/`cancel`, sessions (`createSession`, `openSession`, `withSession`, `listSessions`, `getSession`, `sessionExecute`, `installPackages`, `closeSession`) and session files (`listSessionFiles`, `uploadSessionFile` raw and multipart, `downloadSessionFile`, `deleteSessionFile`).

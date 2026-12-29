@@ -2,14 +2,12 @@
 
 Zero-dependency TypeScript/JavaScript SDK for [SandboxAPI](https://sandboxapi.dev) (`/v1` REST), built on standard `fetch`, `AbortSignal`, and Web Streams (Node `>= 20` and edge runtimes; dual ESM + CJS).
 
-> **Status (`0.1.0-dev.1`):** A development version, only for testing. The first stable version is not yet published. `npm ci && npm pack` in the SDK's own directory builds a package for local use.
-
 ## Server Compatibility
 
 | SDK Version | SandboxAPI Server | Notes |
 |---|---|---|
-| `0.1.0-dev.1` | `>= 4.3.0` (`MIN_API_VERSION = "4.3.0"`) | Full support for `/v1/execute`, streaming, batch, async jobs, `/v1/me`, `/v1/packages`, sessions, curated installs, and session workspace file CRUD. |
-| `0.1.0-dev.1` | `>= 4.4.0` | Adds opt-in `interpreter_mode: 'persistent'` on networkless `python3` sessions and `kernel_restarted` reporting. Explicitly requesting `'persistent'` against a `4.3.x` server fails fast with `UnsupportedFeatureError` and cleans up the created session. |
+| `0.1.0` | `>= 4.3.0` (`MIN_API_VERSION = "4.3.0"`) | Full support for `/v1/execute`, streaming, batch, async jobs, `/v1/me`, `/v1/packages`, sessions, curated installs, and session workspace file CRUD. |
+| `0.1.0` | `>= 4.4.0` | Adds opt-in `interpreter_mode: 'persistent'` on networkless `python3` sessions and `kernel_restarted` reporting. Explicitly requesting `'persistent'` against a `4.3.x` server fails fast with `UnsupportedFeatureError` and cleans up the created session. |
 
 ## Install
 
@@ -21,7 +19,7 @@ npm install @sandboxapi/sdk
 
 Sign in at <https://sandboxapi.dev/login/> with Google, GitHub or email, and create an API key in the dashboard. You do not need to enter payment details. Put it in the quickstart below in place of the example key. Or set it as `SANDBOXAPI_DIRECT_KEY` and leave the example key out of the code, because a key in the code comes first.
 
-The free plan has 1,000 runs per month, up to 30 seconds per run, one trial session at a time and no outbound network. All limits and paid plans: <https://sandboxapi.dev/pricing/>.
+The free plan has 1,000 runs per month, 15 requests per minute including status checks, up to 30 seconds per run, one trial session at a time and no outbound network. All limits and paid plans: <https://sandboxapi.dev/pricing/>.
 
 - **Help:** email `hello@sandboxapi.dev` with the SDK version and the request ID from the error.
 - **Security problem:** report it privately to `security@sandboxapi.dev`. See <https://sandboxapi.dev/security/>.

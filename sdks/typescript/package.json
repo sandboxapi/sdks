@@ -1,6 +1,6 @@
 {
   "name": "@sandboxapi/sdk",
-  "version": "0.1.0-dev.1",
+  "version": "0.1.0",
   "description": "Official zero-dependency TypeScript/JavaScript SDK for SandboxAPI (v1 REST, 4.3.0+ with v4.4 persistent Python session support)",
   "license": "MIT",
   "author": "SandboxAPI (Omnimarkt) <hello@sandboxapi.dev>",

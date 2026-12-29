@@ -7,7 +7,7 @@ Official client libraries for [SandboxAPI](https://sandboxapi.dev), an API that 
 | Python 3.10 or later | `pip install sandboxapi-sdk` | [sdks/python](sdks/python/README.md) |
 | TypeScript and JavaScript, Node 20 or later | `npm install @sandboxapi/sdk` | [sdks/typescript](sdks/typescript/README.md) |
 
-> The first stable version, 0.1.0, is not yet published. Versions with `dev` in their name are only for testing.
+Versions with `dev` in their name are only for testing.
 
 You need a free API key. Sign in at <https://sandboxapi.dev/login/> and create one in the dashboard. The API is documented at <https://sandboxapi.dev/docs/>.
 
